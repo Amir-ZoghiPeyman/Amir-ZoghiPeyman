@@ -45,5 +45,3 @@ My focus is back-end development with Go and PHP/Laravel: designing APIs, workin
 <p align="center">
   <img src="https://www.gitskins.com/api/section/social?username=amir-zoghipeyman&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F176604509%3Fu%3Db302cea07cb121c705aa2140e58a810f64eb057b%26v%3D4" alt="amir-zoghipeyman social visual" />
 </p>
-
-<p align="center"><sub>Amir Zoghi · <a href="https://www.gitskins.com/readme-generator?template=community-akshay-kumar-k-887g">Akshay Kumar k</a> template by <a href="https://www.gitskins.com/creators/Akshayk4284">@Akshayk4284</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=amir-zoghipeyman">GitSkins</a></sub></p>
